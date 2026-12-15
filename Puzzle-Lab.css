@@ -1,0 +1,674 @@
+/**
+ * @name Puzzle Lab 2.0
+ * @author Puzzle Lab
+ * @version 1.0.1
+ * @description CHALLENGE YOUR MIND.
+ */
+
+/* ============================================================
+   PUZZLE LAB 2.0
+   VENCORD QUICKCSS THEME
+   Identity: Mysterious / Minimal / Premium / Purple
+   Compatibility: Discord Visual Refresh
+   ============================================================ */
+
+
+/* ============================================================
+   01 — DESIGN SYSTEM
+   ============================================================ */
+
+:root,
+.theme-dark,
+.visual-refresh {
+    color-scheme: dark !important;
+
+    /* Main backgrounds */
+    --bg-base-primary: #0b0b12 !important;
+    --bg-base-secondary: #12121d !important;
+    --bg-base-tertiary: #191927 !important;
+
+    --background-primary: #12121d !important;
+    --background-secondary: #0b0b12 !important;
+    --background-secondary-alt: #151522 !important;
+    --background-tertiary: #080810 !important;
+    --background-floating: #191927 !important;
+
+    /* Interaction */
+    --background-modifier-hover: #9278ff14 !important;
+    --background-modifier-active: #9278ff25 !important;
+    --background-modifier-selected: #9278ff20 !important;
+    --background-modifier-accent: #29283b !important;
+
+    /* Purple identity */
+    --brand-500: #9278ff !important;
+    --brand-560: #8062ed !important;
+    --brand-600: #7153d9 !important;
+    --brand-experiment: #9278ff !important;
+
+    /* Text */
+    --text-normal: #e8e4f5 !important;
+    --text-default: #e8e4f5 !important;
+    --text-muted: #9290a6 !important;
+    --text-link: #b3a2ff !important;
+    --header-primary: #f0ecff !important;
+    --header-secondary: #aaa5bf !important;
+
+    /* Interactive */
+    --interactive-normal: #aaa5bf !important;
+    --interactive-hover: #c8baff !important;
+    --interactive-active: #9278ff !important;
+    --interactive-muted: #555168 !important;
+
+    /* Theme-specific */
+    --pl-background: #0b0b12;
+    --pl-surface: #12121d;
+    --pl-surface-raised: #191927;
+    --pl-surface-hover: #201d31;
+    --pl-border: #29283b;
+    --pl-purple: #9278ff;
+    --pl-purple-light: #c8baff;
+    --pl-muted: #9290a6;
+}
+
+
+/* ============================================================
+   02 — GLOBAL FOUNDATION
+   ============================================================ */
+
+body,
+#app-mount {
+    background: #0b0b12 !important;
+    color: #e8e4f5 !important;
+}
+
+#app-mount {
+    background-image:
+        radial-gradient(
+            ellipse at 15% 0%,
+            #9278ff0c,
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 95% 100%,
+            #5414b80a,
+            transparent 40%
+        ) !important;
+}
+
+.visual-refresh {
+    background-color: #0b0b12 !important;
+}
+
+
+/* ============================================================
+   03 — SERVER NAVIGATION
+   ============================================================ */
+
+nav[aria-label*="Servers"],
+[class*="guilds_"] {
+    background: #090910 !important;
+    border-right: 1px solid #29283b !important;
+}
+
+[class*="guilds_"] [data-list-item-id^="guildsnav___"] {
+    border-radius: 14px !important;
+    transition: all .2s ease !important;
+}
+
+[class*="guilds_"] [data-list-item-id^="guildsnav___"]:hover {
+    background: #9278ff18 !important;
+    border-radius: 14px !important;
+    transform: translateY(-1px) !important;
+}
+
+[class*="guilds_"] [data-list-item-id^="guildsnav___"][aria-selected="true"] {
+    background: linear-gradient(
+        135deg,
+        #9278ff30,
+        #5414b820
+    ) !important;
+    box-shadow: inset 3px 0 #9278ff !important;
+}
+
+[class*="guilds_"] [class*="pill_"] span {
+    background: #9278ff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 0 8px #9278ff65 !important;
+}
+
+
+/* ============================================================
+   04 — SERVER & DM SIDEBAR
+   ============================================================ */
+
+[class*="sidebar_"] {
+    background: #0e0e18 !important;
+    border-right: 1px solid #29283b !important;
+}
+
+[class*="sidebar_"] [class*="container_"] {
+    background-color: transparent !important;
+}
+
+[class*="sidebar_"] [data-list-item-id^="channels___"] {
+    margin: 2px 5px !important;
+    border-radius: 9px !important;
+    transition: all .18s ease !important;
+}
+
+[class*="sidebar_"] [data-list-item-id^="channels___"]:hover {
+    background: #9278ff12 !important;
+}
+
+[class*="sidebar_"] [data-list-item-id^="channels___"][aria-selected="true"] {
+    background: linear-gradient(
+        90deg,
+        #9278ff25,
+        #9278ff0b
+    ) !important;
+    box-shadow: inset 3px 0 #9278ff !important;
+}
+
+[class*="sidebar_"] [aria-selected="true"] [class*="name_"] {
+    color: #c8baff !important;
+}
+
+[class*="sidebar_"] [class*="header_"] {
+    background: transparent !important;
+    color: #c8baff !important;
+}
+
+
+/* ============================================================
+   05 — USER CONTROL PANEL
+   ============================================================ */
+
+[class*="panels_"] {
+    background: #12121d !important;
+    border-top: 1px solid #29283b !important;
+}
+
+[class*="panels_"] [class*="container_"] {
+    background: transparent !important;
+}
+
+[class*="panels_"] button {
+    border-radius: 8px !important;
+    transition: all .18s ease !important;
+}
+
+[class*="panels_"] button:hover {
+    background: #9278ff18 !important;
+    color: #c8baff !important;
+}
+
+[class*="panels_"] [class*="avatarWrapper_"] {
+    border-radius: 12px !important;
+}
+
+
+/* ============================================================
+   06 — MAIN CHAT WORKSPACE
+   ============================================================ */
+
+[class*="chatContent_"],
+[class*="chat_"] {
+    background: #0b0b12 !important;
+}
+
+[class*="chatContent_"] {
+    background-image:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #9278ff09,
+            transparent 65%
+        ) !important;
+}
+
+[class*="title_"] {
+    color: #f0ecff !important;
+}
+
+
+/* ============================================================
+   07 — CHAT HEADER
+   ============================================================ */
+
+[class*="toolbar_"] {
+    background: #0e0e18 !important;
+    border-bottom: 1px solid #29283b !important;
+}
+
+[class*="chatContent_"] [class*="header_"] {
+    border-bottom-color: #29283b !important;
+}
+
+
+/* ============================================================
+   08 — MESSAGE ORGANIZATION
+   ============================================================ */
+
+[class*="message_"] {
+    border-radius: 9px !important;
+    transition: background .16s ease !important;
+}
+
+[class*="message_"]:hover {
+    background: #9278ff09 !important;
+}
+
+[class*="message_"] [class*="username_"] {
+    color: #c8baff !important;
+}
+
+[class*="message_"] [class*="timestamp_"] {
+    color: #77748c !important;
+}
+
+[class*="message_"] [class*="contents_"] {
+    color: #e8e4f5 !important;
+}
+
+[class*="message_"] [class*="repliedMessage_"] {
+    background: #191927 !important;
+    border-left: 2px solid #9278ff !important;
+    border-radius: 0 7px 7px 0 !important;
+}
+
+[class*="message_"] [class*="mentioned_"] {
+    background: #9278ff12 !important;
+    border-left: 3px solid #9278ff !important;
+}
+
+[class*="message_"] [class*="reaction_"] {
+    background: #191927 !important;
+    border: 1px solid #29283b !important;
+    border-radius: 8px !important;
+}
+
+[class*="message_"] [class*="reaction_"][class*="reactionMe_"] {
+    background: #9278ff25 !important;
+    border-color: #9278ff80 !important;
+}
+
+
+/* ============================================================
+   09 — EMBEDS & CODE BLOCKS
+   ============================================================ */
+
+[class*="embedFull_"] {
+    background: linear-gradient(
+        135deg,
+        #191927,
+        #151522
+    ) !important;
+    border-left: 3px solid #9278ff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 5px 18px #0003 !important;
+}
+
+[class*="embedFull_"] [class*="title_"] {
+    color: #c8baff !important;
+}
+
+pre,
+code,
+[class*="codeBlock_"] {
+    background: #090910 !important;
+    border: 1px solid #29283b !important;
+    border-radius: 9px !important;
+}
+
+code {
+    color: #c8baff !important;
+}
+
+
+/* ============================================================
+   10 — MESSAGE COMPOSER
+   ============================================================ */
+
+[class*="channelTextArea_"] {
+    background: #151522 !important;
+    border: 1px solid #29283b !important;
+    border-radius: 13px !important;
+    box-shadow: 0 4px 15px #0003 !important;
+    transition: all .2s ease !important;
+}
+
+[class*="channelTextArea_"]:focus-within {
+    border-color: #9278ff !important;
+    box-shadow:
+        0 0 0 2px #9278ff20,
+        0 5px 20px #0004 !important;
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+    background: transparent !important;
+}
+
+[class*="channelTextArea_"] [class*="placeholder_"] {
+    color: #77748c !important;
+}
+
+
+/* ============================================================
+   11 — MEMBER LIST
+   ============================================================ */
+
+[class*="members_"] {
+    background: #0e0e18 !important;
+    border-left: 1px solid #29283b !important;
+}
+
+[class*="members_"] [class*="member_"] {
+    border-radius: 8px !important;
+    transition: background .15s ease !important;
+}
+
+[class*="members_"] [class*="member_"]:hover {
+    background: #9278ff12 !important;
+}
+
+[class*="members_"] [class*="membersGroup_"] {
+    color: #a99ae0 !important;
+    letter-spacing: 1px !important;
+    font-weight: 700 !important;
+}
+
+
+/* ============================================================
+   12 — FRIENDS & ACTIVE NOW
+   ============================================================ */
+
+[class*="peopleColumn_"],
+[class*="nowPlayingColumn_"] {
+    background: #0b0b12 !important;
+}
+
+[class*="peopleListItem_"] {
+    border-radius: 10px !important;
+    transition: background .18s ease !important;
+}
+
+[class*="peopleListItem_"]:hover {
+    background: #191927 !important;
+}
+
+
+/* ============================================================
+   13 — CONTEXT MENUS
+   ============================================================ */
+
+[role="menu"],
+[class*="menu_"],
+[class*="contextMenu_"],
+[class*="popout_"] {
+    background: #191927 !important;
+    border: 1px solid #39334f !important;
+    border-radius: 12px !important;
+    box-shadow: 0 12px 35px #0008 !important;
+    backdrop-filter: blur(16px) !important;
+}
+
+[role="menuitem"] {
+    border-radius: 7px !important;
+    transition: background .15s ease !important;
+}
+
+[role="menuitem"]:hover {
+    background: #9278ff20 !important;
+    color: #c8baff !important;
+}
+
+
+/* ============================================================
+   14 — PROFILE POPOUTS
+   ============================================================ */
+
+[class*="userPopout_"],
+[class*="userProfileModal_"],
+[class*="profile_"] {
+    background: #12121d !important;
+    border: 1px solid #39334f !important;
+    border-radius: 14px !important;
+    box-shadow: 0 12px 40px #0008 !important;
+}
+
+[class*="userPopout_"] [class*="overlayBackground_"] {
+    background: #191927 !important;
+}
+
+
+/* ============================================================
+   15 — MODALS
+   ============================================================ */
+
+[class*="modal_"],
+[role="dialog"] {
+    background: #12121d !important;
+    border: 1px solid #39334f !important;
+    border-radius: 15px !important;
+    box-shadow: 0 15px 55px #0009 !important;
+}
+
+[class*="backdrop_"] {
+    background: #05040bd9 !important;
+    backdrop-filter: blur(7px) !important;
+}
+
+[class*="footer_"] {
+    background: #0e0e18 !important;
+}
+
+
+/* ============================================================
+   16 — SETTINGS INTERFACE
+   ============================================================ */
+
+[class*="standardSidebarView_"],
+[class*="contentRegion_"],
+[class*="sidebarRegion_"] {
+    background: #0b0b12 !important;
+}
+
+[class*="sidebarRegion_"] {
+    border-right: 1px solid #29283b !important;
+}
+
+[class*="contentRegionScroller_"] {
+    background: transparent !important;
+}
+
+[class*="item_"][aria-selected="true"] {
+    background: #9278ff20 !important;
+    color: #c8baff !important;
+    border-radius: 8px !important;
+}
+
+[class*="item_"]:hover {
+    background: #9278ff12 !important;
+}
+
+[class*="card_"] {
+    background: #151522 !important;
+    border: 1px solid #29283b !important;
+    border-radius: 12px !important;
+}
+
+
+/* ============================================================
+   17 — BUTTONS
+   ============================================================ */
+
+button,
+[role="button"] {
+    transition: all .18s ease !important;
+}
+
+button[class*="lookFilled_"],
+button[class*="colorBrand_"] {
+    background: linear-gradient(
+        135deg,
+        #9278ff,
+        #7153d9
+    ) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 9px !important;
+}
+
+button[class*="lookFilled_"]:hover,
+button[class*="colorBrand_"]:hover {
+    background: linear-gradient(
+        135deg,
+        #a18aff,
+        #8062ed
+    ) !important;
+    box-shadow: 0 4px 16px #9278ff35 !important;
+    transform: translateY(-1px) !important;
+}
+
+
+/* ============================================================
+   18 — INPUTS & SEARCH
+   ============================================================ */
+
+input,
+textarea,
+[class*="input_"],
+[class*="searchBar_"] {
+    background: #151522 !important;
+    color: #e8e4f5 !important;
+    border-color: #29283b !important;
+    border-radius: 9px !important;
+}
+
+input:focus,
+textarea:focus,
+[class*="input_"]:focus-within {
+    border-color: #9278ff !important;
+    box-shadow: 0 0 0 2px #9278ff20 !important;
+    outline: none !important;
+}
+
+
+/* ============================================================
+   19 — TOOLTIPS & NOTIFICATIONS
+   ============================================================ */
+
+[class*="tooltip_"] {
+    background: #252044 !important;
+    color: #e8e4f5 !important;
+    border: 1px solid #9278ff50 !important;
+    border-radius: 8px !important;
+}
+
+[class*="toast_"],
+[class*="notice_"] {
+    background: #191927 !important;
+    border: 1px solid #39334f !important;
+    border-radius: 10px !important;
+}
+
+
+/* ============================================================
+   20 — SCROLLBARS
+   ============================================================ */
+
+* {
+    scrollbar-width: thin !important;
+    scrollbar-color: #51427e #0b0b12 !important;
+}
+
+::-webkit-scrollbar {
+    width: 7px !important;
+    height: 7px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0b12 !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #51427e !important;
+    border-radius: 20px !important;
+    border: 2px solid #0b0b12 !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9278ff !important;
+}
+
+
+/* ============================================================
+   21 — FINAL DETAILS
+   ============================================================ */
+
+::selection {
+    background: #9278ff60 !important;
+    color: white !important;
+}
+
+a {
+    color: #b3a2ff !important;
+    transition: color .15s ease !important;
+}
+
+a:hover {
+    color: #d4caff !important;
+}
+
+hr {
+    border-color: #29283b !important;
+}
+
+[class*="divider_"] {
+    background: #29283b !important;
+}
+
+:focus-visible {
+    outline: 2px solid #9278ff !important;
+    outline-offset: 2px !important;
+}
+
+
+/* ============================================================
+   PUZZLE LAB 2.0
+   CHALLENGE YOUR MIND.
+   ============================================================ */
+
+/* PUZZLE LAB — HOME ICON */
+
+[data-list-item-id="guildsnav___home"] .childWrapper_JJ-hgR {
+    background: transparent !important;
+}
+
+[data-list-item-id="guildsnav___home"] .childWrapper_JJ-hgR svg {
+    display: none !important;
+}
+
+[data-list-item-id="guildsnav___home"] .childWrapper_JJ-hgR::before {
+    content: "" !important;
+    display: block !important;
+    width: 28px !important;
+    height: 28px !important;
+    background: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg") center / contain no-repeat !important;
+}
+
+/* Hide original Discord logo */
+div[data-list-item-id="guildsnav___home"] 
+.childWrapper_JJ-hgR > svg {
+    display: none !important;
+}
+
+[data-list-item-id="guildsnav___home"] .childWrapper_JJ-hgR {
+    background-image: url("https://raw.githubusercontent.com/RealAmirPlaysGD/puzzle-lab-dc/main/puzzle-lab-icon.svg") !important;
+    background-size: 28px 28px !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+[data-list-item-id="guildsnav___home"] .childWrapper_JJ-hgR svg {
+    display: none !important;
+}
