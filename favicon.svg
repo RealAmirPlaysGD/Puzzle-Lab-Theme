@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24103f"/>
+      <stop offset="55%" stop-color="#100b20"/>
+      <stop offset="100%" stop-color="#070611"/>
+    </linearGradient>
+
+    <linearGradient id="piece" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0caff"/>
+      <stop offset="22%" stop-color="#c084fc"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#5414b8"/>
+    </linearGradient>
+
+    <filter id="neon" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="white" stop-opacity=".65"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+
+  <circle cx="32" cy="32" r="24" fill="#a855f7" opacity=".12"
+          filter="url(#neon)"/>
+
+  <path d="M25 10h8a7 7 0 1 1 14 0h7v16h-7a7 7 0 1 0 0 14h7v14H38v-7a7 7 0 1 0-14 0v7H10V38h7a7 7 0 1 0 0-14h-7V10h15z"
+        transform="translate(0 1)"
+        fill="#3b1470" opacity=".8"/>
+
+  <path d="M25 10h8a7 7 0 1 1 14 0h7v16h-7a7 7 0 1 0 0 14h7v14H38v-7a7 7 0 1 0-14 0v7H10V38h7a7 7 0 1 0 0-14h-7V10h15z"
+        fill="url(#piece)" filter="url(#neon)"/>
+
+  <path d="M13 13h11v2H13z M13 13v9"
+        fill="none" stroke="url(#shine)"
+        stroke-width="1.5" stroke-linecap="round"/>
+
+  <path d="M32 4v3 M60 32h-3 M32 60v-3 M4 32h3"
+        stroke="#c084fc" stroke-width="1.2"
+        stroke-linecap="round" opacity=".65"/>
+
+  <rect x="1" y="1" width="62" height="62" rx="15"
+        fill="none" stroke="#c084fc" stroke-opacity=".55"/>
+</svg>\
